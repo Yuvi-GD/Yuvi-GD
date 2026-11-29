@@ -28,19 +28,16 @@ Specializing in scalable architecture, gameplay engineering, and custom engine m
 
 **Gameplay and Engine**
 
-![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Blueprints](https://img.shields.io/badge/Blueprints-008FBA?style=for-the-badge&logo=unrealengine&logoColor=white) ![Gameplay Ability System](https://img.shields.io/badge/Gameplay_Ability_System-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Lyra](https://img.shields.io/badge/Lyra-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![EOS](https://img.shields.io/badge/Epic_Online_Services-313131?style=for-the-badge&logo=epicgames&logoColor=white)
+![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Blueprints](https://img.shields.io/badge/Blueprints-008FBA?style=for-the-badge&logo=unrealengine&logoColor=white) ![Gameplay Ability System](https://img.shields.io/badge/Gameplay_Ability_System-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Lyra](https://img.shields.io/badge/Lyra-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Slate and UMG](https://img.shields.io/badge/Slate_and_UMG-008FBA?style=for-the-badge&logo=unrealengine&logoColor=white)
 
 **Native and Low-Level Systems**
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white) ![Sokol](https://img.shields.io/badge/Sokol-171517?style=for-the-badge&logoColor=white) ![SDL3](https://img.shields.io/badge/SDL3-171517?style=for-the-badge&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white) ![Sokol](https://img.shields.io/badge/Sokol-171517?style=for-the-badge&logoColor=white) ![SDL3](https://img.shields.io/badge/SDL3-171517?style=for-the-badge&logoColor=white)
 
-**UI and Native Interfaces**
-
-![Slate and UMG](https://img.shields.io/badge/Slate_and_UMG-008FBA?style=for-the-badge&logo=unrealengine&logoColor=white) ![Slint UI](https://img.shields.io/badge/Slint_UI-171517?style=for-the-badge&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Tether](https://img.shields.io/badge/Tether-8F5733?style=for-the-badge&logoColor=white)
 
 **Multiplayer and Server**
 
-![FastArray Replication](https://img.shields.io/badge/FastArray_Replication-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Replication Graphs](https://img.shields.io/badge/Replication_Graphs-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Dedicated Servers](https://img.shields.io/badge/Dedicated_Servers-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
+![FastArray Replication](https://img.shields.io/badge/FastArray_Replication-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Replication Graphs](https://img.shields.io/badge/Replication_Graphs-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Dedicated Servers](https://img.shields.io/badge/Dedicated_Servers-313131?style=for-the-badge&logo=unrealengine&logoColor=white)  ![EOS](https://img.shields.io/badge/Epic_Online_Services-313131?style=for-the-badge&logo=epicgames&logoColor=white)
 
 **Backend Support**
 
