@@ -104,8 +104,8 @@ Specializing in scalable architecture, gameplay engineering, and custom engine m
       <p>An ultra-lightweight, zero-dependency wrapper that compiles static web applications into standalone executables. Leverages the host OS's native WebView to eliminate Electron bloat, resulting in sub-3MB binaries.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yuvi-GD/qenba">Qenba Browser</a></h3>
-      <p>A modern, highly customizable web browser built on a fast C++20 core. Features a hardware-accelerated Slint UI, native WebView2 rendering, and a unique hybrid architecture for deep UI customization.</p>
+      <h3><a href="https://github.com/Yuvi-GD/3DViewer">3DViewer</a></h3>
+      <p>A 3D model viewer built using Sokol GFX for rendering and CGLM for math operations, supporting OBJ file formats with real-time rotation, zoom, and lighting controls.</p>
     </td>
   </tr>
 </table>
