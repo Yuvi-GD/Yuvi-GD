@@ -82,12 +82,12 @@ Specializing in scalable architecture, gameplay engineering, and custom engine m
 <table align="center" cellpadding="15">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yuvi-GD/Rvelent">Rvelent Game Engine</a></h3>
-      <p>An open-source, modular C++20 3D game engine platform. Built to explore modern rendering pipelines, it features decoupled plug-and-play modules for graphics and physics, powered by a robust SDL3 hardware abstraction layer.</p>
+      <h3><a href="https://github.com/Yuvi-GD/Tether">Tether</a></h3>
+      <p>A lightweight, ECS-based UI engine written in C for building custom UI libraries and frameworks, with modular rendering, layout, and declarative UI support.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yuvi-GD/qenba">Qenba Browser</a></h3>
-      <p>A modern, highly customizable web browser built on a fast C++20 core. Features a hardware-accelerated Slint UI, native WebView2 rendering, and a unique hybrid architecture for deep UI customization.</p>
+      <h3><a href="https://github.com/Yuvi-GD/Rvelent">Rvelent Engine</a></h3>
+      <p>An open-source, modular C++20 3D game engine platform. Built to explore modern rendering pipelines, it features decoupled plug-and-play modules for graphics and physics, powered by a robust SDL3 hardware abstraction layer.</p>
     </td>
   </tr>
   <tr>
@@ -96,8 +96,8 @@ Specializing in scalable architecture, gameplay engineering, and custom engine m
       <p>An ultra-lightweight, zero-dependency wrapper that compiles static web applications into standalone executables. Leverages the host OS's native WebView to eliminate Electron bloat, resulting in sub-3MB binaries.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yuvi-GD/ultra-audio">Ultra Audio</a></h3>
-      <p>A real-time, ultra-low latency bidirectional audio routing solution. Built with native audio backends and the Opus codec to route high-fidelity VOIP/audio over UDP and high-performance ADB-forwarded USB transports.</p>
+      <h3><a href="https://github.com/Yuvi-GD/qenba">Qenba Browser</a></h3>
+      <p>A modern, highly customizable web browser built on a fast C++20 core. Features a hardware-accelerated Slint UI, native WebView2 rendering, and a unique hybrid architecture for deep UI customization.</p>
     </td>
   </tr>
 </table>
