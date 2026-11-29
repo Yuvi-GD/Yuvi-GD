@@ -26,21 +26,32 @@ Specializing in scalable architecture, gameplay engineering, and custom engine m
 
 ### Technical Stack
 
-**Game Engine & Native Architecture** 
+**Gameplay and Engine**
 
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine_5-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Blueprints](https://img.shields.io/badge/Blueprints-008FBA?style=for-the-badge&logo=unrealengine&logoColor=white) ![EOS](https://img.shields.io/badge/Epic_Online_Services-313131?style=for-the-badge&logo=epicgames&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)  ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Blueprints](https://img.shields.io/badge/Blueprints-008FBA?style=for-the-badge&logo=unrealengine&logoColor=white) ![Gameplay Ability System](https://img.shields.io/badge/Gameplay_Ability_System-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Lyra](https://img.shields.io/badge/Lyra-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![EOS](https://img.shields.io/badge/Epic_Online_Services-313131?style=for-the-badge&logo=epicgames&logoColor=white)
 
-**Backend & Web Infrastructure & Tools** 
+**Native and Low-Level Systems**
 
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white) ![Sokol](https://img.shields.io/badge/Sokol-171517?style=for-the-badge&logoColor=white) ![SDL3](https://img.shields.io/badge/SDL3-171517?style=for-the-badge&logoColor=white)
+
+**UI and Native Interfaces**
+
+![Slate and UMG](https://img.shields.io/badge/Slate_and_UMG-008FBA?style=for-the-badge&logo=unrealengine&logoColor=white) ![Slint UI](https://img.shields.io/badge/Slint_UI-171517?style=for-the-badge&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Tether](https://img.shields.io/badge/Tether-8F5733?style=for-the-badge&logoColor=white)
+
+**Multiplayer and Server**
+
+![FastArray Replication](https://img.shields.io/badge/FastArray_Replication-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Replication Graphs](https://img.shields.io/badge/Replication_Graphs-313131?style=for-the-badge&logo=unrealengine&logoColor=white) ![Dedicated Servers](https://img.shields.io/badge/Dedicated_Servers-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
+
+**Backend Support**
+
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 <br/>
 
-### Connect & Collaboration 
+### Connect and Collaboration
 
-[![Portfolio](https://img.shields.io/badge/Website-181717?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yuvi-gd.onrender.com/)&nbsp;&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yuvi-gd)&nbsp;&nbsp;&nbsp;&nbsp;[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Yuvi_GD)&nbsp;&nbsp;&nbsp;&nbsp;[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Yuvi_GD)
+[![Portfolio](https://img.shields.io/badge/Website-181717?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yuvi-gd.onrender.com/)&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yuvi-gd)&nbsp;&nbsp;[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Yuvi_GD)&nbsp;&nbsp;[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Yuvi_GD)
 
-<br/>
 
 ### Support Open Source Development
 
